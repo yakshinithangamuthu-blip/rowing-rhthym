@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071b36, #123e65);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #64eaff;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #c4e7ff;
+    margin-bottom: 22px;
+}
+
+.hud {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    background: #102b4b;
+    padding: 16px;
+    border-radius: 12px 12px 0 0;
+    font-weight: bold;
+    color: #64eaff;
+}
+
+.hud span {
+    color: white;
+    margin-left: 5px;
+}
+
+.game-area {
+    position: relative;
+    background: #167eb0;
+    border: 3px solid #64eaff;
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(3, 17, 37, 0.88);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.overlay h2 {
+    font-size: 34px;
+    color: #64eaff;
+    margin-bottom: 15px;
+}
+
+.overlay p {
+    margin-bottom: 25px;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    background: #00c9a7;
+    color: #042c35;
+    font-weight: bold;
+    font-size: 17px;
+    padding: 14px 30px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #64eaff;
+    transform: scale(1.05);
+}
+
+.controls {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: #102b4b;
+    padding: 18px;
+    color: #d2edff;
+    font-size: 14px;
+}
+
+.restart {
+    margin-top: 20px;
+    background: #ffc857;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .hud {
+        font-size: 12px;
+        padding: 12px 4px;
+    }
+
+    .overlay h2 {
+        font-size: 22px;
+    }
+
+    .overlay p {
+        font-size: 12px;
+    }
+
+    button {
+        font-size: 13px;
+        padding: 10px 18px;
+    }
+}

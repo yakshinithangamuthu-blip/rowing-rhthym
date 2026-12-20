@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rowing Rhythm - G0223</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+        <header>
+            <h1>🚣 ROWING RHYTHM</h1>
+            <p>Master the rhythm. Win the race!</p>
+        </header>
+
+        <section class="hud">
+            <div>LEVEL <span id="level">1</span></div>
+            <div>SCORE <span id="score">0</span></div>
+            <div>TIME <span id="timer">60</span>s</div>
+            <div>SPEED <span id="speed">0</span></div>
+        </section>
+
+        <div class="game-area">
+            <canvas id="gameCanvas" width="900" height="450"></canvas>
+
+            <div id="overlay" class="overlay">
+                <h2 id="message">READY TO ROW?</h2>
+                <p id="description">
+                    Press SPACE in rhythm to move your boat!
+                </p>
+                <button id="startBtn">START GAME</button>
+            </div>
+        </div>
+
+        <section class="controls">
+            <p>⌨️ SPACE = ROW</p>
+            <p>🎯 Match the rhythm indicator</p>
+            <p>🚧 Avoid obstacles</p>
+        </section>
+
+        <button id="restartBtn" class="restart">
+            ↻ RESTART GAME
+        </button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
